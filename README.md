@@ -14,6 +14,40 @@ Explore the seven-page interactive dashboard developed in Looker Studio.
 
 [Launch Umma Market Dashboard](https://datastudio.google.com/reporting/94e73f67-194a-473f-b257-95d47df0c527)
 
+## Dashboard Preview
+
+## Dashboard Preview
+
+### Cover Page
+
+![Umma Market](Final_BI_Portada.png)
+
+### Executive Summary
+
+![Executive Summary](Final_BI_Hoja2.png)
+
+### Sales Trends
+
+![Sales Trends](Final_BI_Hoja3.png)
+
+### Geographic Distribution
+
+![Geographic Distribution](Final_BI_Hoja4.png)
+
+### Top Products
+
+![Top Products](Final_BI_Hoja5.png)
+
+### Transaction Analysis
+
+![Transaction Analysis](Final_BI_Hoja6.png)
+
+### Business Conclusions
+
+![Business Conclusions](Final_BI_Hoja7.png)
+
+
+
 ## Project Documentation
 
 [View the complete project report (Spanish)](https://docs.google.com/document/d/1-A51RLxnSGF6Q-m7GITy8-zJ49-Biz7WQ22XiUXRy6U/edit?usp=sharing)
